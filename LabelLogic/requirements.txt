@@ -1,0 +1,8 @@
+Flask==3.0.3
+Jinja2==3.1.4
+Werkzeug==3.0.4
+itsdangerous==2.2.0
+click==8.1.7
+# Optional for label image generation (run locally when you want sticker PNGs)
+qrcode==7.4.2
+pillow==10.4.0
